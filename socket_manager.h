@@ -9,7 +9,7 @@ struct SocketManagerItem {
     bool isUdp;
     bool hasSent;
     bool fakeHttpProxyFlag;
-    DWORD createdAt;
+    ULONGLONG createdAt;
 };
 
 class SocketManager {

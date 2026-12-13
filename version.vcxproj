@@ -115,6 +115,9 @@
     <ClCompile Include="log_utils.cpp" />
     <ClCompile Include="proxy_info.cpp" />
     <ClCompile Include="socket_manager.cpp" />
+    <ClCompile Include="udp_dpi.cpp" />
+    <ClCompile Include="udp_hook.cpp" />
+    <ClCompile Include="ws_hook.cpp" />
   </ItemGroup>
   <ItemGroup>
     <CustomBuild Include="version.asm">
@@ -135,6 +138,9 @@
     <ClInclude Include="log_utils.h" />
     <ClInclude Include="proxy_info.h" />
     <ClInclude Include="socket_manager.h" />
+    <ClInclude Include="udp_dpi.h" />
+    <ClInclude Include="udp_hook.h" />
+    <ClInclude Include="ws_hook.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets" />

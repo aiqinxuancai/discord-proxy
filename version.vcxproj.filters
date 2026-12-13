@@ -62,6 +62,15 @@
     <ClCompile Include="log_utils.cpp">
       <Filter>Source</Filter>
     </ClCompile>
+    <ClCompile Include="ws_hook.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="udp_dpi.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="udp_hook.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="Source.def">
@@ -88,6 +97,15 @@
       <Filter>Header</Filter>
     </ClInclude>
     <ClInclude Include="log_utils.h">
+      <Filter>Header</Filter>
+    </ClInclude>
+    <ClInclude Include="ws_hook.h">
+      <Filter>Header</Filter>
+    </ClInclude>
+    <ClInclude Include="udp_dpi.h">
+      <Filter>Header</Filter>
+    </ClInclude>
+    <ClInclude Include="udp_hook.h">
       <Filter>Header</Filter>
     </ClInclude>
   </ItemGroup>

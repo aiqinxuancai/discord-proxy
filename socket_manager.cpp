@@ -17,9 +17,9 @@ void SocketManager::Delete(int index) {
 }
 
 void SocketManager::ClearTimeoutSock() {
-    DWORD tick = GetTickCount64() - 30000;
+    ULONGLONG now = GetTickCount64();
     for (int i = (int)items.size() - 1; i >= 0; i--) {
-        if (items[i].createdAt < tick) {
+        if (now >= items[i].createdAt && (now - items[i].createdAt) > 30000ULL) {
             Delete(i);
         }
     }
